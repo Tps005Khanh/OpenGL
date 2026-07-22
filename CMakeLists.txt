@@ -16,12 +16,32 @@ option(USE_GLFW_STATIC
 )
 
 # ============================================================
-# Source files
+# Find source files
+# ============================================================
+
+file(GLOB_RECURSE PROJECT_SOURCES
+    CONFIGURE_DEPENDS
+    ${CMAKE_SOURCE_DIR}/src/*.cpp
+    ${CMAKE_SOURCE_DIR}/src/*.c
+)
+
+# ============================================================
+# Find header files
+# ============================================================
+
+file(GLOB_RECURSE PROJECT_HEADERS
+    CONFIGURE_DEPENDS
+    ${CMAKE_SOURCE_DIR}/include/Project/*.h
+    ${CMAKE_SOURCE_DIR}/include/Project/*.hpp
+)
+
+# ============================================================
+# Create executable
 # ============================================================
 
 add_executable(OpenGLProject
-    src/main.cpp
-    src/glad.c
+    ${PROJECT_SOURCES}
+    ${PROJECT_HEADERS}
 )
 
 # ============================================================
