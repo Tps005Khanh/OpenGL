@@ -1,3 +1,9 @@
+#cmake -S . -B build -G "MinGW Makefiles" -DUSE_GLFW_STATIC=ON
+#cmake --build build   
+#glslangValidator --version //check syntax shader gl file 
+#pacman -S mingw-w64-ucrt-x86_64-glslang //glslangValidator on msys2 ucrt64
+
+
 cmake_minimum_required(VERSION 3.20)
 
 project(OpenGLProject LANGUAGES C CXX)
@@ -95,5 +101,3 @@ set_target_properties(OpenGLProject PROPERTIES
     ${CMAKE_SOURCE_DIR}/bin
 )
 
-#cmake -S . -B build -G "MinGW Makefiles" -DUSE_GLFW_STATIC=ON
-#cmake --build build   

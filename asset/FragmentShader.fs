@@ -5,5 +5,5 @@ uniform float uniColor;
 
 void main()
 {
-    FragColor = vec4(0.0, uniColor, 0.0, vertexColor.z);
+    FragColor = vec4(vertexColor.x*uniColor, vertexColor.y*uniColor, vertexColor.z*uniColor ,1.0f);
 }

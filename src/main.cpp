@@ -99,8 +99,8 @@ int main()
         // ------
         if(count == INT32_MAX) count = 0;
         ++count;
-        //float timeValue = glfwGetTime();
-        float brightNess = fabs(sin((M_PI_2/10000)*count));
+        float timeValue = glfwGetTime();
+        float brightNess = fabs(sin((M_PI_2/12000)*count));
         ourShader.setFloat("uniColor",brightNess);
         glClearColor(0.2f, 0.3f, 0.3f, 1.0f);
         glClear(GL_COLOR_BUFFER_BIT);
